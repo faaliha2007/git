@@ -1,0 +1,40 @@
+<style>
+
+  
+
+
+
+    .navbar {
+        background-color: black;
+        color: white;
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+    }
+
+    .nav__desc {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+
+    }
+       @media screen and (max-width:600px){
+       
+        .nav__desc{
+            display: none;
+        }
+     }
+</style>
+<div class="navbar">
+    <div class="head">
+        <h1>Navbar</h1>
+    </div>
+    <div class="nav__desc">
+        <p>Home</p>
+        <p>about us</p>
+        <p>contact us</p>
+    </div>
+</div>
